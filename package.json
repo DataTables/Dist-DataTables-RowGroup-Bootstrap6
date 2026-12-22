@@ -1,0 +1,59 @@
+{
+    "name": "datatables.net-rowgroup-bs6",
+    "description": "RowGroup for DataTables with styling for [Bootstrap 6](https://getbootstrap.com/)",
+    "main": "./js/rowGroup.bootstrap6.js",
+    "module": "./js/rowGroup.bootstrap6.mjs",
+    "style": "./css/rowGroup.bootstrap6.css",
+    "types": "./types/rowGroup.bootstrap6.d.ts",
+    "version": "2.1.1",
+    "files": [
+        "js",
+        "css",
+        "types"
+    ],
+    "keywords": [
+        "RowGroup",
+        "Row Grouping",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table",
+        "filter",
+        "sort"
+    ],
+    "dependencies": {
+        "datatables.net-rowgroup": "2.1.1",
+        "datatables.net-bs6": "^3.1"
+    },
+    "author": {
+        "name": "SpryMedia Ltd",
+        "url": "http://datatables.net"
+    },
+    "homepage": "https://datatables.net",
+    "bugs": "https://datatables.net/forums",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/DataTables/RowGroup.git"
+    },
+    "exports": {
+        ".": {
+            "types": "./types/rowGroup.bootstrap6.d.ts",
+            "style": "./css/rowGroup.bootstrap6.css",
+            "import": "./js/rowGroup.bootstrap6.mjs",
+            "require": "./js/rowGroup.bootstrap6.js",
+            "default": "./js/rowGroup.bootstrap6.mjs"
+        },
+        "./js/*": "./js/*",
+        "./css": {
+            "types": "./types/css.d.ts",
+            "default": "./css/rowGroup.bootstrap6.css"
+        },
+        "./css/*": {
+            "types": "./types/css.d.ts",
+            "default": "./css/*"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true
+}

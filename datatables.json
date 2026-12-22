@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/rowGroup.bootstrap6.js",
+        "js/rowGroup.bootstrap6.min.js",
+        "js/rowGroup.bootstrap6.min.mjs",
+        "js/rowGroup.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/rowGroup.bootstrap6.css",
+        "css/rowGroup.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/rowGroup.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/RowGroup",
+    "last-tag": "2.1.1",
+    "last-sync": "2c13191b097b305e482ed12a9c66f4e1e201f3a9"
+}

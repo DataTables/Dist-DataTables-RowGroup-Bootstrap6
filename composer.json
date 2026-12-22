@@ -1,0 +1,33 @@
+{
+    "name": "datatables.net/datatables.net-rowgroup-bs6",
+    "description": "RowGroup for DataTables with styling for Bootstrap 6",
+    "support": {
+        "forum": "https://datatables.net/forums",
+        "source": "https://github.com/DataTables/Dist-DataTables-RowGroup-Bootstrap 6"
+    },
+    "homepage": "http://www.datatables.net/",
+    "authors": [
+        {
+            "name": "SpryMedia",
+            "homepage": "https://datatables.net"
+        }
+    ],
+    "license": [
+        "MIT"
+    ],
+    "prefer-stable": true,
+    "minimum-stability": "dev",
+    "keywords": [
+        "RowGroup",
+        "Row Grouping",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "jQuery",
+        "table"
+    ],
+    "require": {
+        "datatables.net/datatables.net-rowgroup": "2.1.1",
+        "datatables.net/datatables.net-bs6": "^3.1"
+    }
+}
